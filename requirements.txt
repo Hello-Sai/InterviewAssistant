@@ -1,0 +1,11 @@
+python-dotenv
+pydub
+pyaudio
+pygame
+gtts
+vosk
+moviepy
+PyPDF2
+python-docx
+langchain
+chromadb
